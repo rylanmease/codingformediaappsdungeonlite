@@ -23,7 +23,7 @@ public class DungeonGenerator : MonoBehaviour
     {
         // 1. Build the exact sequence you want for this level loop
         roomQueue.Enqueue(RoomType.Danger);
-        roomQueue.Enqueue(RoomType.Safe);
+        roomQueue.Enqueue(RoomType.Danger);
         roomQueue.Enqueue(RoomType.Danger);
         roomQueue.Enqueue(RoomType.Safe);
         roomQueue.Enqueue(RoomType.Boss);
@@ -63,7 +63,7 @@ public class DungeonGenerator : MonoBehaviour
         float roll = Random.value;
 
         if (roll < 0.6f) return RoomType.Danger;      // 60% chance for a danger room
-        if (roll < 0.85f) return RoomType.Safe;     // 15% chance for a safe room
+        if (roll < 0.85f) return RoomType.Safe;     // 10% chance for a safe room
         return RoomType.Treasure;                  
     }
 

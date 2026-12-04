@@ -5,7 +5,7 @@ public class PlayerHealth : MonoBehaviour
 {
     [Header("Health Settings")]
     [Tooltip("The maximum health the player starts with.")]
-    public int baseMaxHealth = 10;
+    public int baseMaxHealth = 20;
     [HideInInspector]
     public int maxHealth; // Calculated dynamically
     public int currentHealth; // Tracks the player's health during gameplay
